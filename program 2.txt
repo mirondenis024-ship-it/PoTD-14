@@ -1,0 +1,14 @@
+ int n, rezultat;
+    cout << "Introdu un numar: ";
+    cin >> n;
+
+    if (n == 0) {
+        rezultat = 0; 
+    } else if (n % 2 == 0) {
+        rezultat = 2; 
+    } else {
+        rezultat = 1; 
+    }
+
+    cout << "Rezultat: " << rezultat << endl;
+    return 0;
