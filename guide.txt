@@ -1,0 +1,1 @@
+Ai 3 programe in C++ , foloseste-l pe cel corect. Numarele pe care trebuie sa le folosesti afla in contul de scratch. Coverteaza ce ai primit in A1Z26 , dupaia cu vigenere cipher , cheia se afla tot in contul scratch.
